@@ -1,0 +1,100 @@
+Vancouver,Seattle,1,Gray
+Vancouver,Seattle,1,Gray
+Vancouver,Calgary,3,Gray
+Calgary,Seattle,4,Gray
+Seattle,Portland,1,Gray
+Seattle,Portland,1,Gray
+Seattle,Helena,6,Yellow
+Portland,Salt Lake City,6,Blue
+Portland,San Francisco,5,Pink
+Portland,San Francisco,5,Green
+San Francisco,Los Angeles,3,Pink
+San Francisco,Los Angeles,3,Yellow
+Los Angeles,Las Vegas,2,Gray
+Los Angeles,Phoenix,3,Gray
+Las Vegas,Salt Lake City,3,Orange
+Salt Lake City,Helena,3,Pink
+Calgary,Helena,4,Gray
+Calgary,Winnipeg,6,White
+Los Angeles,El Paso,6,Black
+Phoenix,Santa Fe,3,Gray
+Phoenix,Denver,5,White
+Helena,Denver,4,Green
+Salt Lake City,Denver,3,Red
+Salt Lake City,Denver,3,Yellow
+Helena,Winnipeg,4,Blue
+Denver,Santa Fe,2,Gray
+El Paso,Santa Fe,2,Gray
+El Paso,Houston,6,Green
+El Paso,Dallas,4,Red
+El Paso,Oklahoma City,5,Yellow
+Santa Fe,Oklahoma City,3,Blue
+Denver,Oklahoma City,4,Red
+Denver,Kansas City,4,Black
+Denver,Kansas City,4,Orange
+Denver,Omaha,4,Pink
+Helena,Omaha,5,Red
+Helena,Duluth,6,Orange
+Winnipeg,Duluth,4,Black
+Winnipeg,Sault St Marie,6,Gray
+Sault St Marie,Montreal,5,Black
+Duluth,Sault St Marie,3,Gray
+Sault St Marie,Toronto,2,Gray
+Duluth,Toronto,6,Pink
+Duluth,Chicago,3,Red
+Omaha,Chicago,4,Blue
+Toronto,Chicago,4,White
+Chicago,Saint Louis,2,Green
+Chicago,Saint Louis,2,White
+Chicago,Pittsburgh,3,Orange
+Chicago,Pittsburgh,3,Black
+Kansas City,Saint Louis,2,Blue
+Kansas City,Saint Louis,2,Pink
+Duluth,Omaha,2,Gray
+Duluth,Omaha,2,Gray
+Kansas City,Omaha,2,Gray
+Kansas City,Omaha,2,Gray
+Kansas City,Oklahoma City,2,Gray
+Kansas City,Oklahoma City,2,Gray
+Oklahoma City,Dallas,2,Gray
+Oklahoma City,Dallas,2,Gray
+Dallas,Houston,1,Gray
+Dallas,Houston,1,Gray
+Houston,New Orleans,2,Gray
+New Orleans,Little Rock,3,Green
+New Orleans,Miami,6,Red
+Miami,Atlanta,5,Blue
+New Orleans,Atlanta,4,Yellow
+New Orleans,Atlanta,4,Orange
+Atlanta,Nashville,1,Gray
+Atlanta,Charleston,2,Gray
+Raleigh,Charleston,2,Gray
+Atlanta,Raleigh,2,Gray
+Atlanta,Raleigh,2,Gray
+Washington,Raleigh,2,Gray
+Washington,Raleigh,2,Gray
+Montreal,Boston,2,Gray
+Montreal,Boston,2,Gray
+Boston,New York,2,Yellow
+Boston,New York,2,Red
+New York,Pittsburgh,2,Green
+New York,Pittsburgh,2,White
+New York,Washington,2,Black
+New York,Washington,2,Orange
+Nashville,Raleigh,3,Black
+Nashville,Pittsburgh,4,Yellow
+Toronto,Pittsburgh,2,Gray
+Toronto,Montreal,3,Gray
+Montreal,New York,3,Blue
+Miami,Charleston,4,Pink
+Little Rock,Dallas,2,Gray
+Little Rock,Oklahoma City,2,Gray
+Little Rock,Saint Louis,2,Gray
+Little Rock,Nashville,3,White
+Raleigh,Pittsburgh,2,Gray
+Washington,Pittsburgh,2,Gray
+Phoenix,El Paso,3,Gray
+San Francisco,Salt Lake City,5,White
+San Francisco,Salt Lake City,5,Orange
+Saint Louis,Pittsburgh,5,Green
+Saint Louis,Nashville,2,Gray
