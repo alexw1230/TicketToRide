@@ -2,6 +2,8 @@
 #include <fstream>
 #include <sstream>
 #include <unordered_map>
+#include <algorithm>
+#include <queue>
 
 int Map::cityId(const std::string& name) {
     for (int i = 0; i < (int)cities.size(); i++) {
@@ -43,5 +45,50 @@ void Map::loadRoutes(const std::string& path) {
         std::getline(ss, length, ',');
         std::getline(ss, color);
         addRoute(a, b, std::stoi(length), parseColor(color));
+    }
+}
+std::vector<int> Map::shortestPath(int from, int to, const std::vector<int>& cost) const {
+    std::vector<int> dist(cities.size(), BLOCKED);
+    std::vector<int> via(cities.size(), -1);   // route used to reach each city
+    std::priority_queue<std::pair<int, int>, std::vector<std::pair<int, int>>, std::greater<>> queue;
+    dist[from] = 0;
+    queue.push({0, from});
+
+    while (!queue.empty()) {
+        auto [d, city] = queue.top();
+        queue.pop();
+        if (d > dist[city]) {
+            continue;
+        }
+        for (int id : adj[city]) {
+            int next = (routes[id].a == city) ? routes[id].b : routes[id].a;
+            if (cost[id] != BLOCKED && d + cost[id] < dist[next]) {
+                dist[next] = d + cost[id];
+                via[next] = id;
+                queue.push({dist[next], next});
+            }
+        }
+    }
+
+    std::vector<int> path;
+    for (int city = to; via[city] != -1;) {
+        const Route& r = routes[via[city]];
+        path.push_back(via[city]);
+        city = (r.a == city) ? r.b : r.a;
+    }
+    std::reverse(path.begin(), path.end());
+    return path;
+}
+
+void Map::loadDestinations(const std::string& path) {
+    std::ifstream file(path);
+    std::string line;
+    while (std::getline(file, line)) {
+        std::stringstream ss(line);
+        std::string a, b, points;
+        std::getline(ss, a, ',');
+        std::getline(ss, b, ',');
+        std::getline(ss, points);
+        destinations.push_back({cityId(a), cityId(b), std::stoi(points)});
     }
 }
